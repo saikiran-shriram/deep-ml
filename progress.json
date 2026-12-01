@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:46:24.848Z",
+  "generated_at": "2026-12-01T03:54:29.162Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -481,6 +481,19 @@
       "last_pushed_at": "2026-12-01T03:46:27.770Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:1113": {
+      "kind": "problem",
+      "id": "1113",
+      "title": "Employees Earning More Than Their Managers",
+      "difficulty": "medium",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1113",
+      "path": "problems/1113-employees-earning-more-than-their-managers",
+      "first_solved_at": "2026-12-01T03:54:31.038Z",
+      "last_pushed_at": "2026-12-01T03:54:31.038Z",
+      "language": "sql",
+      "lines": 5
     }
   }
 }
