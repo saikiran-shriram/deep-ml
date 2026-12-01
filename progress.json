@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:54:29.162Z",
+  "generated_at": "2026-12-01T03:55:51.419Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -491,9 +491,9 @@
       "url": "https://www.deep-ml.com/problems/1113",
       "path": "problems/1113-employees-earning-more-than-their-managers",
       "first_solved_at": "2026-12-01T03:54:31.038Z",
-      "last_pushed_at": "2026-12-01T03:54:31.038Z",
+      "last_pushed_at": "2026-12-01T03:55:53.756Z",
       "language": "sql",
-      "lines": 5
+      "lines": 9
     }
   }
 }
