@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:35:24.893Z",
+  "generated_at": "2026-12-04T13:43:14.735Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -611,6 +611,19 @@
       "last_pushed_at": "2026-12-04T13:35:33.537Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:2218": {
+      "kind": "problem",
+      "id": "2218",
+      "title": "Find Duplicate Signups on a Composite Key",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2218",
+      "path": "problems/2218-find-duplicate-signups-on-a-composite-key",
+      "first_solved_at": "2026-12-04T13:43:23.383Z",
+      "last_pushed_at": "2026-12-04T13:43:23.383Z",
+      "language": "sql",
+      "lines": 6
     }
   }
 }
