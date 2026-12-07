@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**53** solved · 53 problems · 0 labs · 0 math · 0 intuition
+**54** solved · 54 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,6 +17,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Add Two Numbers as Linked Lists](https://www.deep-ml.com/problems/1086) | easy | 2026-11-22 | [solution](problems/1086-add-two-numbers-as-linked-lists) |
 | [Apply Zero Padding to an Image](https://www.deep-ml.com/problems/239) | easy | 2026-12-06 | [solution](problems/0239-apply-zero-padding-to-an-image) |
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-11-25 | [solution](problems/1108-average-per-group) |
+| [Binary Tree Traversals and Left and Right Side Views](https://www.deep-ml.com/problems/2088) | easy | 2026-12-07 | [solution](problems/2088-binary-tree-traversals-and-left-and-right-side-views) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-11-21 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
 | [Calculate Covariance Matrix](https://www.deep-ml.com/problems/10) | easy | 2026-11-22 | [solution](problems/0010-calculate-covariance-matrix) |
 | [Calculate Image Brightness](https://www.deep-ml.com/problems/70) | easy | 2026-11-26 | [solution](problems/0070-calculate-image-brightness) |
