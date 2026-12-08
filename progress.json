@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:59:50.504Z",
+  "generated_at": "2026-12-08T15:11:58.618Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -715,6 +715,19 @@
       "last_pushed_at": "2026-12-08T14:59:51.453Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:1118": {
+      "kind": "problem",
+      "id": "1118",
+      "title": "Days Warmer Than the Previous Day",
+      "difficulty": "medium",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1118",
+      "path": "problems/1118-days-warmer-than-the-previous-day",
+      "first_solved_at": "2026-12-08T15:11:59.871Z",
+      "last_pushed_at": "2026-12-08T15:11:59.871Z",
+      "language": "sql",
+      "lines": 8
     }
   }
 }
