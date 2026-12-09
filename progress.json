@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:41:43.541Z",
+  "generated_at": "2026-12-09T08:01:08.437Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -740,6 +740,19 @@
       "first_solved_at": "2026-12-09T04:41:43.883Z",
       "last_pushed_at": "2026-12-09T04:41:43.883Z",
       "language": "python",
+      "lines": 16
+    },
+    "problem:1122": {
+      "kind": "problem",
+      "id": "1122",
+      "title": "Each Customer's Lowest-Priced Order",
+      "difficulty": "medium",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1122",
+      "path": "problems/1122-each-customer-s-lowest-priced-order",
+      "first_solved_at": "2026-12-09T08:01:09.782Z",
+      "last_pushed_at": "2026-12-09T08:01:09.782Z",
+      "language": "sql",
       "lines": 16
     }
   }
