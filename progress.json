@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:11:58.618Z",
+  "generated_at": "2026-12-09T04:41:43.541Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -728,6 +728,19 @@
       "last_pushed_at": "2026-12-08T15:11:59.871Z",
       "language": "sql",
       "lines": 8
+    },
+    "problem:772": {
+      "kind": "problem",
+      "id": "772",
+      "title": "Duplicated N-gram Coverage Ratio",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/772",
+      "path": "problems/0772-duplicated-n-gram-coverage-ratio",
+      "first_solved_at": "2026-12-09T04:41:43.883Z",
+      "last_pushed_at": "2026-12-09T04:41:43.883Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
