@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**68** solved · 68 problems · 0 labs · 0 math · 0 intuition
+**69** solved · 69 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -78,6 +78,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Detect a Cycle in a Linked List and a Graph](https://www.deep-ml.com/problems/1087) | medium | 2026-11-30 | [solution](problems/1087-detect-a-cycle-in-a-linked-list-and-a-graph) |
 | [Each Customer's Lowest-Priced Order](https://www.deep-ml.com/problems/1122) | medium | 2026-12-09 | [solution](problems/1122-each-customer-s-lowest-priced-order) |
 | [Employees Earning More Than Their Managers](https://www.deep-ml.com/problems/1113) | medium | 2026-12-01 | [solution](problems/1113-employees-earning-more-than-their-managers) |
+| [Implement a Trie for Prefix Matching](https://www.deep-ml.com/problems/1083) | medium | 2026-12-15 | [solution](problems/1083-implement-a-trie-for-prefix-matching) |
 | [Rank Rows Within Partitions Using Window Functions](https://www.deep-ml.com/problems/1114) | medium | 2026-11-30 | [solution](problems/1114-rank-rows-within-partitions-using-window-functions) |
 | [Top-3 Salaries Per Department](https://www.deep-ml.com/problems/1111) | medium | 2026-11-27 | [solution](problems/1111-top-3-salaries-per-department) |
 
