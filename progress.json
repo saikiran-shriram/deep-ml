@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:38:28.471Z",
+  "generated_at": "2026-12-17T05:40:10.776Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -959,9 +959,9 @@
       "url": "https://www.deep-ml.com/problems/1110",
       "path": "problems/1110-nth-highest-salary-with-ties-and-null",
       "first_solved_at": "2026-12-17T05:38:30.929Z",
-      "last_pushed_at": "2026-12-17T05:38:30.929Z",
+      "last_pushed_at": "2026-12-17T05:40:13.020Z",
       "language": "sql",
-      "lines": 19
+      "lines": 16
     }
   }
 }
