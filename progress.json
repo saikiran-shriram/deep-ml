@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:58:05.943Z",
+  "generated_at": "2026-12-17T05:26:35.629Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -936,6 +936,19 @@
       "last_pushed_at": "2026-12-16T06:58:06.221Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:1324": {
+      "kind": "problem",
+      "id": "1324",
+      "title": "Immutable Arrays: Functional Updates with .at",
+      "difficulty": "easy",
+      "category": "Jax",
+      "url": "https://www.deep-ml.com/problems/1324",
+      "path": "problems/1324-immutable-arrays-functional-updates-with-at",
+      "first_solved_at": "2026-12-17T05:26:37.892Z",
+      "last_pushed_at": "2026-12-17T05:26:37.892Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
