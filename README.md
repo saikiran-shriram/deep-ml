@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**79** solved · 79 problems · 0 labs · 0 math · 0 intuition
+**80** solved · 80 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -82,6 +82,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-11-20 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Your first JOIN](https://www.deep-ml.com/problems/1109) | easy | 2026-11-25 | [solution](problems/1109-your-first-join) |
 | [Alpha-Beta Pruning Implementation](https://www.deep-ml.com/problems/632) | medium | 2026-11-28 | [solution](problems/0632-alpha-beta-pruning-implementation) |
+| [Binomial Distribution Probability](https://www.deep-ml.com/problems/79) | medium | 2026-12-21 | [solution](problems/0079-binomial-distribution-probability) |
 | [Chi-square Probability Distribution](https://www.deep-ml.com/problems/176) | medium | 2026-12-18 | [solution](problems/0176-chi-square-probability-distribution) |
 | [Days Warmer Than the Previous Day](https://www.deep-ml.com/problems/1118) | medium | 2026-12-08 | [solution](problems/1118-days-warmer-than-the-previous-day) |
 | [Detect a Cycle in a Linked List and a Graph](https://www.deep-ml.com/problems/1087) | medium | 2026-11-30 | [solution](problems/1087-detect-a-cycle-in-a-linked-list-and-a-graph) |
