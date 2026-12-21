@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**80** solved · 80 problems · 0 labs · 0 math · 0 intuition
+**81** solved · 81 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -41,6 +41,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Duplicated N-gram Coverage Ratio](https://www.deep-ml.com/problems/772) | easy | 2026-12-09 | [solution](problems/0772-duplicated-n-gram-coverage-ratio) |
 | [Exact Match Score with Normalization](https://www.deep-ml.com/problems/325) | easy | 2026-12-08 | [solution](problems/0325-exact-match-score-with-normalization) |
 | [Expected Value and Variance of an n-Sided Die](https://www.deep-ml.com/problems/179) | easy | 2026-12-05 | [solution](problems/0179-expected-value-and-variance-of-an-n-sided-die) |
+| [Feature Scaling Implementation](https://www.deep-ml.com/problems/16) | easy | 2026-12-21 | [solution](problems/0016-feature-scaling-implementation) |
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-11-23 | [solution](problems/1103-filter-rows-with-where) |
 | [Filter Rows with WHERE, Then Groups with HAVING](https://www.deep-ml.com/problems/2217) | easy | 2026-11-28 | [solution](problems/2217-filter-rows-with-where-then-groups-with-having) |
 | [Find Duplicate Signups on a Composite Key](https://www.deep-ml.com/problems/2218) | easy | 2026-12-04 | [solution](problems/2218-find-duplicate-signups-on-a-composite-key) |
